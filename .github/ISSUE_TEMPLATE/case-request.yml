@@ -1,0 +1,39 @@
+name: Public incident case request
+description: Propose a publicly documented EVM incident for a defensive regression case.
+title: "[Case]: "
+labels: [case-request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not submit a vulnerability that may still put live funds at risk. Use the affected project's responsible-disclosure process first.
+  - type: input
+    id: incident
+    attributes:
+      label: Incident or vulnerability class
+      description: Name the public incident or the defensive vulnerability class.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: Link primary evidence and reputable public analyses.
+    validations:
+      required: true
+  - type: textarea
+    id: invariant
+    attributes:
+      label: Proposed defensive invariant
+      description: What security assumption should become an executable regression test?
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: The underlying facts are already public.
+          required: true
+        - label: The proposal does not include secrets or non-public exploit details.
+          required: true
