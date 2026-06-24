@@ -16,6 +16,7 @@ All notable changes to this project are documented here.
 
 - README now distinguishes archived academic PoCs from CI-normalized cases.
 - Roadmap now tracks portfolio publication and future normalization work.
+- CI now uses the current Node.js-compatible checkout action.
 
 ## [0.1.0] - 2026-06-24
 
