@@ -2,6 +2,21 @@
 
 All notable changes to this project are documented here.
 
+## [0.2.0] - 2026-06-24
+
+### Added
+
+- Academic archive of 16 historical-fork Foundry PoCs across four chains.
+- Public case catalog with fork anchors and source-comment loss estimates.
+- Long-form Korean DxSale v1 LP locker drain case-study report.
+- Research portfolio describing the evidence-to-regression workflow.
+- Reusable defensive incident-analysis and report-generation prompt.
+
+### Changed
+
+- README now distinguishes archived academic PoCs from CI-normalized cases.
+- Roadmap now tracks portfolio publication and future normalization work.
+
 ## [0.1.0] - 2026-06-24
 
 ### Added

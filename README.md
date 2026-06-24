@@ -17,7 +17,18 @@ Incident reports often explain what happened without leaving maintainers a regre
 3. a patched reference implementation;
 4. defensive invariants that can be reused during reviews.
 
-## Included case
+## Research portfolio
+
+This repository now documents a broader body of academic Web3 security work:
+
+- **16 historical-fork Foundry PoC artifacts** covering public incidents on Ethereum, BNB Chain, Arbitrum, and Polygon;
+- **1 CI-normalized regression case** with a local model, exact historical guard, patched reference, and defensive tests;
+- **1 long-form Korean DxSale report** showing fact/inference separation, trace analysis, selector decoding, root-cause reasoning, and remediation;
+- **1 reusable defensive analysis prompt** used to standardize PoC and report production under explicit safety constraints.
+
+See the [research portfolio](docs/research-portfolio.md) and [academic PoC catalog](research/academic-pocs/README.md). Archived PoCs preserve research history but are not presented as CI-normalized or production-ready cases.
+
+## CI-normalized case
 
 ### TrustedVolumes RFQ authorization boundary
 
@@ -66,6 +77,10 @@ This is a defensive research repository.
 ## Contributing
 
 New cases should be based on public evidence and must include a local model, defensive invariant, remediation, sources, and a clearly documented safety boundary. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Maintainer automation
+
+The [defensive incident-analysis prompt](prompts/defensive-incident-analysis.md) guides evidence collection, historical fork construction, test verification, and Korean report generation. It is a research harness rather than an autonomous source of truth: every address, selector, amount, claim, and test result must be reviewed before publication.
 
 ## Roadmap
 

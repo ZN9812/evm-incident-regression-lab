@@ -9,6 +9,8 @@ This repository contains defensive smart-contract security research.
 - Do not add secrets, private RPC endpoints, private keys, or non-public incident evidence.
 - Preserve the wrong-chain and wrong-block guards on every historical fork test.
 - Route potentially live vulnerabilities through responsible disclosure before public work.
+- Keep imported academic PoCs under `research/academic-pocs/` until they satisfy the normalized-case requirements.
+- Treat prompts as research harnesses; verify every generated address, selector, amount, source, claim, and test result before publication.
 
 ## Verification
 
